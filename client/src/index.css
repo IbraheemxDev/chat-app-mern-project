@@ -1,0 +1,17 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Arizonia&family=Carter+One&family=Miniver&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,400;0,600;0,700;1,300;1,400;1,500&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stardos+Stencil:wght@400;700&display=swap');
+
+@import "tailwindcss";
+
+*{
+  font-family: "Outfit", sans-serif;
+  /* font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal; */
+}
+
+/* scroll bar hide krne ke lie */
+::-webkit-scrollbar{  
+  display: none;
+}
